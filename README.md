@@ -1,5 +1,7 @@
 # Spotter — Weather-Aware Truck Routing
 
+**Live Demo:** [https://spotter-weather-routing-gold.vercel.app](https://spotter-weather-routing-gold.vercel.app) *(public, zero login required)*
+
 A full-stack **React + Django** web application that helps truck drivers and dispatchers choose the safest drivable route based on **ETA-matched hourly weather forecasts**, **truck load weight rules**, and **travel time**.
 
 Built for the **Spotter Labs Full Stack Developer** technical assessment.
