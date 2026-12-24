@@ -1,0 +1,106 @@
+@import "tailwindcss";
+@import "maplibre-gl/dist/maplibre-gl.css";
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+}
+
+/* Custom subtle scrollbars for the dispatch sidebar */
+.sidebar-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.sidebar-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.sidebar-scroll::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 9999px;
+}
+.sidebar-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.45);
+}
+
+/* Crisp MapLibre popup styling matching Spotter dark glass theme */
+.spotter-popup .maplibregl-popup-content {
+  background: rgba(10, 22, 34, 0.96);
+  backdrop-filter: blur(12px);
+  color: #f1f5f9;
+  border: 1px solid rgba(56, 189, 248, 0.22);
+  border-radius: 12px;
+  padding: 12px 14px;
+  box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.65);
+  font-family: "Inter", system-ui, sans-serif;
+  min-width: 240px;
+}
+.spotter-popup .maplibregl-popup-close-button {
+  color: #94a3b8;
+  font-size: 18px;
+  padding: 4px 8px;
+  right: 2px;
+  top: 2px;
+}
+.spotter-popup .maplibregl-popup-close-button:hover {
+  color: #f8fafc;
+  background: transparent;
+}
+.spotter-popup.maplibregl-popup-anchor-bottom .maplibregl-popup-tip {
+  border-top-color: rgba(10, 22, 34, 0.96);
+}
+.spotter-popup.maplibregl-popup-anchor-top .maplibregl-popup-tip {
+  border-bottom-color: rgba(10, 22, 34, 0.96);
+}
+.spotter-popup.maplibregl-popup-anchor-left .maplibregl-popup-tip {
+  border-right-color: rgba(10, 22, 34, 0.96);
+}
+.spotter-popup.maplibregl-popup-anchor-right .maplibregl-popup-tip {
+  border-left-color: rgba(10, 22, 34, 0.96);
+}
+
+/* Smooth range slider styling */
+input[type="range"].spotter-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: rgba(148, 163, 184, 0.28);
+  outline: none;
+}
+input[type="range"].spotter-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #14b8a6;
+  border: 2px solid #f8fafc;
+  box-shadow: 0 2px 8px rgba(20, 184, 166, 0.55);
+  cursor: pointer;
+  transition: transform 0.12s ease;
+}
+input[type="range"].spotter-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+input[type="range"].spotter-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #14b8a6;
+  border: 2px solid #f8fafc;
+  box-shadow: 0 2px 8px rgba(20, 184, 166, 0.55);
+  cursor: pointer;
+}
+
+.maplibregl-ctrl-attrib {
+  font-size: 10px !important;
+  background: rgba(15, 23, 42, 0.72) !important;
+  color: #cbd5e1 !important;
+}
+.maplibregl-ctrl-attrib a {
+  color: #5eead4 !important;
+}
